@@ -26,12 +26,10 @@ Nesta seção, você encontrará a documentação completa do nosso sistema, pro
    - Descrição detalhada das principais funcionalidades e componentes do sistema, destacando sua utilidade e modo de operação.
 
 4. **Principais Arquivos**
-   - Instruções detalhadas sobre como usar o sistema, incluindo fluxos de trabalho típicos e exemplos práticos.
+   - Instruções detalhadas sobre a localização e função dos principais arquivos do projeto.
 
 5. **Páginas WEB**
-   - Orientações para administradores do sistema, abrangendo tópicos como gerenciamento de usuários, configurações avançadas e manutenção do sistema.
+   - Documentação detalhada de todos os componentes da aplicação web.
 
 6. **Guias de Uso**
-   - Documentação técnica para desenvolvedores sobre a API do sistema e possíveis integrações com outras plataformas e serviços.
-
-Esperamos que esta documentação seja uma ferramenta útil para você entender e aproveitar ao máximo nosso sistema. Se tiver alguma dúvida ou precisar de assistência adicional, não hesite em entrar em contato conosco.
+   - Guias completos de como utilizar o sistema, voltado ao usuário final.
