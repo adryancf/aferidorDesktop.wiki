@@ -1,32 +1,54 @@
+# AferidorDesktop
 O AferidorDesktop é uma ferramenta desenvolvida para simplificar e otimizar o processo de inventário de máquinas e softwares em ambientes corporativos. Ao substituir o processo manual, que exigia visitas individuais a cada máquina, esta ferramenta permite a obtenção rápida e precisa de dados, com a premissa de que o próprio colaborador ou usuário da máquina possa realizar a coleta e enviá-la para o departamento responsável.
 
-O sistema é composto por um programa em python, instalado no computador do usuário e uma interface web que se conecta ao programa e comanda desde o processo de obtenção dos dados até o envio.
+O sistema consiste em um programa Python instalado no computador do usuário e uma interface web que se conecta a esse programa, coordenando todas as etapas, desde a obtenção dos dados até o envio.
 
-Desde modo, o processo se da pelos seguintes passos:
+>Adicionar um fluxograma aqui do processo simplificado
 
-1. Abrir a página principal;
-2. Clique em "Comece já!";
-3. Caso já tenha o programa instalado, pule para o passo 4;
-  * Clique em download e siga atentamente as instruções
-  * Desative o anti-virus do seu computador
-  * Execute o instalador como administrador e prossiga com a instalação;
-  * Após instalado recarregue a página e volte ao passo 2.
-4. Clique em "Abrir aferidorDesktop.exe
+### Resumo do Processo:
+
+1. **Abrir a página principal:**
+   - Acesse a página principal do sistema.
+
+2. **Comece já!:**
+   - Clique no botão "Comece já!" para iniciar o processo.
+
+3. **Instalação do Programa:**
+   - Se você ainda não tem o programa instalado:
+     - Clique em "Download" e siga atentamente as instruções.
+     - Desative temporariamente o antivírus do seu computador.
+     - Execute o instalador como administrador e siga as instruções de instalação.
+     - Após a instalação, recarregue a página e volte ao passo 2.
+
+4. **Abrir o Programa:**
+   - Após a instalação, abra o programa clicando em "Abrir aferidorDesktop.exe" no site.
+
+5. **Aguardar Conexão:**
+   - Aguarde até que seja exibida a confirmação de que você está conectado.
+
+6. **Iniciar o Scan:**
+   - Clique no botão "Scan" e aguarde os dados serem exibidos na página.
+
+7. **Revisar e Enviar Dados:**
+   - Confira os dados exibidos, preencha o formulário correspondente e envie para o departamento.
+   
+8. **Conclusão:**
+   - Parabéns! A aferição foi concluída com sucesso.
 
 
+Através dessa sequência simples e direta, desde o acesso à página principal até o envio dos dados ao departamento responsável, é garantido um procedimento fluído e acessível a todos os usuários, não apenas simplificando a aferição, mas também assegurando a precisão e confiabilidade dos resultados obtidos.
 
+# Detalhando o programa
 
-Para melhor entedimento, abaixo estão listadas as principais features da ferramenta:
-### Página principal fluída e integrada ao software
-A página principal do site foi projetada com o intuito de simplificar e tornar mais intuitivo o processo de aferição para o usuário final. O principal foco foi garantir uma experiência agradável, sendo simples e direta, fornecendo indicações claras ao usuário sobre o que precisa ser feito. 
+Ainda neste contexto de simplificação e facilitação do uso foi projeto a página principal do site. O principal foco foi garantir uma experiência agradável, sendo simples e direta, fornecendo indicações claras ao usuário sobre o que precisa ser feito. 
 
 ![image](https://github.com/adryancf/aferidorDesktop/assets/70554459/cce2c685-f603-4eb9-a8a7-2c092d1b3fe5)
 
-Baseado nessa abordagem, foi desenvolvido um **tour** pelas principais funcionalidades do site, o qual é disponibilizado ao usuário por meio de uma mensagem de boas-vindas ao abrir a página pela primeira vez. Além disso, essa mensagem é exibida em todas as visitas subsequentes até que o usuário opte por desativá-la, clicando no rodapé do pop-up.
+Foi desenvolvido também um **tour** pelas principais funcionalidades do site, o qual é disponibilizado ao usuário por meio de uma mensagem de boas-vindas ao abrir a página pela primeira vez. Além disso, essa mensagem é exibida em todas as visitas subsequentes até que o usuário opte por desativá-la, clicando no rodapé do pop-up.
 
 ![image](https://github.com/adryancf/aferidorDesktop/assets/70554459/ad9bcdc0-39ee-40db-8070-1abe04d76b61)
 
-#### 
+Como já visto previamente, todo o controle do aplicativo que obtêm as informações requisitadas é realizado pelo site, desde a abertura até o encerramento, evitando uma alternância desnecessária entre plataformas para evitar uma confusão do usuário.
 
 
 
