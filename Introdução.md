@@ -44,14 +44,49 @@ Ainda neste contexto de simplificação e facilitação do uso foi projeto a pá
 
 ![image](https://github.com/adryancf/aferidorDesktop/assets/70554459/cce2c685-f603-4eb9-a8a7-2c092d1b3fe5)
 
+### Tour
+
 Foi desenvolvido também um **tour** pelas principais funcionalidades do site, o qual é disponibilizado ao usuário por meio de uma mensagem de boas-vindas ao abrir a página pela primeira vez. Além disso, essa mensagem é exibida em todas as visitas subsequentes até que o usuário opte por desativá-la, clicando no rodapé do pop-up.
 
 ![image](https://github.com/adryancf/aferidorDesktop/assets/70554459/ad9bcdc0-39ee-40db-8070-1abe04d76b61)
 
-Como já visto previamente, todo o controle do aplicativo que obtêm as informações requisitadas é realizado pelo site, desde a abertura até o encerramento, evitando uma alternância desnecessária entre plataformas para evitar uma confusão do usuário.
+### Controle total da aplicação
+
+Como já discutido anteriormente, todo o controle das informações solicitadas é gerenciado pelo site do aplicativo, desde sua abertura até o encerramento. Essa abordagem visa evitar uma alternância desnecessária entre plataformas, proporcionando uma experiência mais fluida para o usuário e reduzindo a possibilidade de confusão.
+
+![image](https://github.com/adryancf/aferidorDesktop/assets/70554459/a8df840d-2e82-4b2f-832f-0fbf1c5aadf1)
+
+### Visualização instantânea dos dados
+
+Os dados coletados são exibidos instantaneamente na página, oferecendo aos usuários uma visão imediata e atualizada do status do inventário.
+
+![image](https://github.com/adryancf/aferidorDesktop/assets/70554459/73f04d4c-71f9-484b-a892-050dcd5bc540)
+
+### Formulário de envio completo
+
+Permite o envio de dados coletados junto com informações relevantes sobre o colaborador associado a máquina.
+
+# Página de Administrador
+Reúne todos os dados recebidos, fornecendo uma visão detalhada de todo o processo. Além disso, oferece a capacidade de atualizar ou cadastrar informações sobre o hardware diretamente.
+
+![image](https://github.com/adryancf/aferidorDesktop/assets/70554459/69f3217f-64cd-4435-a6a9-eff4dbe18f52)
+
+![image](https://github.com/adryancf/aferidorDesktop/assets/70554459/3c51c061-569d-46cc-a061-4aad8b13aa43)
+
+### Comparação com dados anteriores
+Na interface de administrador, é possível realiza a comparação dos dados coletados com registros anteriores da mesma máquina, facilitando a identificação de alterações ou discrepâncias ao longo do tempo.
+
+#### Hardware
+![image](https://github.com/adryancf/aferidorDesktop/assets/70554459/5c8e4f7b-3db7-4b09-b112-b516f7d05430)
+
+#### Software
 
 
+Nessa tela, o sistema compara todos os softwares instalados na máquina verificada e seleciona aqueles que considera mais relevantes com base na lista de softwares pagos mantida pela empresa.
 
+![image](https://github.com/adryancf/aferidorDesktop/assets/70554459/65822b5a-5b3d-40eb-84b3-ab09d73b4cc2)
+
+O administrador, ao identificar algum software que julgue necessário associar à máquina, pode fazê-lo através do botão de adição (+). Após enviar essa ação, o programa será vinculado à máquina selecionada.
 
 
 
@@ -59,6 +94,6 @@ Como já visto previamente, todo o controle do aplicativo que obtêm as informa�
   * **Visualização instantânea dos dados**: Os dados coletados são exibidos instantaneamente na página, oferecendo aos usuários uma visão imediata e atualizada do status do inventário.
   * **Formulário de envio completo**: Permite o envio de dados coletados junto com informações relevantes sobre o colaborador associado a máquina.
   * **Interface de administrador abrangente**: Reúne todos os dados recebidos, fornecendo uma visão detalhada de todo o processo. Além disso, oferece a capacidade de atualizar ou cadastrar informações sobre o hardware diretamente.
-  * **Comparação com dados anteriores**:  Na interface de administrador, é possível realiza a comparação dos dados coletados com registros anteriores da mesma máquina, facilitando a identificação de alterações ou discrepâncias ao longo do tempo.
+  * **Comparação com dados anteriores**:  
   
 Com essas funcionalidades, o AferidorDesktop simplifica todo o processo de aferição de hardwares e softwares, aumentando tanto a periodicidade quanto a confiabilidade dos dados obtidos.
