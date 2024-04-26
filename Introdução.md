@@ -84,9 +84,14 @@ Na interface de administrador, é possível realiza a comparação dos dados col
 
 Nessa tela, o sistema compara todos os softwares instalados na máquina verificada e seleciona aqueles que considera mais relevantes com base na lista de softwares pagos mantida pela empresa.
 
-![image](https://github.com/adryancf/aferidorDesktop/assets/70554459/65822b5a-5b3d-40eb-84b3-ab09d73b4cc2)
+![image](https://github.com/adryancf/aferidorDesktop/assets/70554459/adcf003f-a380-47a6-aad6-f88ab5606d7e)
 
 O administrador, ao identificar algum software que julgue necessário associar à máquina, pode fazê-lo através do botão de adição (+). Após enviar essa ação, o programa será vinculado à máquina selecionada.
+
+![Adicionando software](https://github.com/adryancf/aferidorDesktop/assets/adcionandoSoftware.gif)
+
+
+
 
 
 
