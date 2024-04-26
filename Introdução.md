@@ -78,7 +78,10 @@ Permite o envio de dados coletados junto com informações relevantes sobre o co
 
 
 # Página de Administrador
-Reúne todos os dados recebidos, fornecendo uma visão detalhada de todo o processo. Além disso, oferece a capacidade de atualizar ou cadastrar informações sobre o hardware diretamente.
+
+Composto por duas abas, sendo a "Novos Registros" onde são reunidos todos os dados recebidos para oferecer uma visão abrangente do processo, com organização por setores e simplificação da atualização ou cadastro de informações sobre o hardware por meio de comparações com registros existentes. Enquanto a aba "Enviados" exibe todos os registros que foram enviados, fornecendo informações relevantes sobre essa inserção.
+
+Além disso, esta página é protegida por senha, apresentando uma tela de login para que o usuário insira suas credenciais. Também há a opção de redefinir a senha, tanto através da página de login quanto pela barra de navegação da página do administrador.
 
 ![image](https://github.com/adryancf/aferidorDesktop/assets/70554459/69f3217f-64cd-4435-a6a9-eff4dbe18f52)
 
@@ -112,7 +115,15 @@ O administrador, ao identificar algum software que julgue necessário associar �
 
 # Envio dos dados
 
-Como já adiantado anteriormente, o sistema é programado para enviar as inconsistências entre o aferido e o já presente no banco de dados, nos casos de atualização. Neste contexto, antes do envio, é exibido um resumo de tudo o que será enviado para conferência do administrador.
+Conforme mencionado anteriormente, o sistema é configurado para enviar as disparidades entre os dados aferidos e os já existentes no banco de dados, durante os processos de atualização. Dentro desse contexto, antes do envio, um resumo completo do que será enviado é exibido para que o administrador possa revisar e confirmar.
+
+![image](https://github.com/adryancf/aferidorDesktop/assets/70554459/e37bc1b5-b9fd-452c-b3c1-f95886a15009)
+
+Após a confirmação do envio, na aba "Enviados", você pode verificar o registro inserido, incluindo detalhes como o tipo de envio, o usuário responsável e a data da realização. Se quiser mais informações sobre um envio específico, basta clicar sobre ele para acessar os detalhes detalhados.
+
+![image](https://github.com/adryancf/aferidorDesktop/assets/70554459/282245ed-ecf3-434a-aa40-517da347596a)
+
+![image](https://github.com/adryancf/aferidorDesktop/assets/70554459/da309c5c-fa5c-4f43-9f42-6da5c07a679e)
 
 
 
