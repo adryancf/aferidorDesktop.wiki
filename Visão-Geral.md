@@ -2,7 +2,13 @@ O AferidorDesktop é uma ferramenta desenvolvida para simplificar e otimizar o p
 
 O sistema consiste em um programa Python instalado no computador do usuário e uma interface web que se conecta a esse programa, coordenando todas as etapas, desde a obtenção dos dados até o envio.
 
->Adicionar um fluxograma aqui do processo simplificado
+A seguir, há uma visão geral das funcionalidades oferecidas pelo programa, juntamente com uma descrição do processo de aferição facilitado por ele.
+
+# Aferição dos dados da máquina
+
+Nosso objetivo foi tornar o processo o mais simples e fluido possível, adotando passos rápidos e intuitivos para garantir acessibilidade a todos os públicos, inclusive aqueles com pouca familiaridade com a tecnologia.
+
+![Fluxograma de Processos](https://github.com/adryancf/aferidorDesktop/blob/main/3.Manuais%20e%20Fluxogramas/FLUXOGRAMA/Processo%20de%20aferi%C3%A7%C3%A3o%20simplificado%20(aferidorDesktop).jpeg)
 
 ### Resumo do Processo:
 
