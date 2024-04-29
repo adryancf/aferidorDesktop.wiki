@@ -130,6 +130,10 @@ Após a confirmação do envio, na aba "Enviados", você pode verificar o regist
 
 ![image](https://github.com/adryancf/aferidorDesktop/assets/70554459/da309c5c-fa5c-4f43-9f42-6da5c07a679e)
 
+# Formulário de avalição
+
+Para compreender as dificuldades enfrentadas pelos usuários e aprimorar tanto o sistema quanto os processos previstos, foi desenvolvido um formulário de opinião. Este formulário é disponibilizado ao usuário ao finalizar a aferição, permitindo que ele forneça feedback voluntariamente.
+
 
 
 **Com essas funcionalidades, o AferidorDesktop simplifica todo o processo de aferição de hardwares e softwares, aumentando tanto a periodicidade quanto a confiabilidade dos dados obtidos.**
