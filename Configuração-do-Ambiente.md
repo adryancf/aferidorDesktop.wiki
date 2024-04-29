@@ -7,7 +7,7 @@ Para este projeto foi utilizado o Apache como servidor HTTP e o banco de dados M
    - Após a instalação, inicie os serviços do Apache e MySQL no painel de controle do XAMPP.
 
 3. **Configuração dos Arquivos:**
-   - Baixe o código-fonte do projeto e copie a pasta `site/aferidorDesktop/` para `xampp/htdocs/` na sua máquina.
+   - Baixe o código-fonte do projeto e copie a pasta [`site/aferidorDesktop/`](https://github.com/adryancf/aferidorDesktop/tree/main/site/aferidorDesktop) para `xampp/htdocs/` na sua máquina.
 
 4. **Importe o Banco de Dados:**
    - Baixe o arquivo SQL [aferidordesktop.sql](https://github.com/adryancf/aferidorDesktop/blob/main/site/aferidordesktop.sql).
