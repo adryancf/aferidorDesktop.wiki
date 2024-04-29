@@ -4,8 +4,8 @@ Nesta seção, serão detalhados os arquivos que compõem essa funcionalidade, b
 
 # Página Principal
 
-**--------- Em construção ---------**
+**-------------------------------------- Em construção --------------------------------------**
 
 # Página de Administrador
 
-**--------- Em construção ---------**
+**-------------------------------------- Em construção --------------------------------------**
