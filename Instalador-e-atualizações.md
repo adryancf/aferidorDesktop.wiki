@@ -25,31 +25,33 @@ Com base nisso, ao digitar **`aferidordesktop://open`** no navegador, o sistema 
 
 ### Arquivo Executável (EXE)
 O programa é compilado em um arquivo executável (EXE) através do (auto-py-to-exe)[https://pypi.org/project/auto-py-to-exe/] seguindo esta configuração: 
- - **Script Location**: `Modulo/GUI/main.py`
- - **Onefile**: `One Directory` (Cria o EXE + um diretório com todos os arquivos)
+ - **Script Location**: `1.Programa Desktop/GUI/main.py`
+ - **Onefile**: `One Directory` (Cria o EXE + diretório com todos os arquivos)
  - **Console Window**: `Window Based (hide the console)`
- - **Icon**: `Modulo/GUI/favicon.ico`
- - **Additional Files**: `Modulo/GUI/modulo_ScanSystem.py`, `Modulo/GUI/servidorWebSocket.py`, `Modulo/GUI/tela_inicial.py`
- - **Advanced** -> **Windows specific options** -> **--version-file**: `Modulo/GUI/file_version.txt` (Arquivo com os dados de versão)
+ - **Icon**: `1.Programa Desktop/GUI/favicon.ico`
+ - **Additional Files**: `1.Programa Desktop/GUI/modulo_ScanSystem.py`, `1.Programa Desktop/GUI/servidorWebSocket.py`, `1.Programa Desktop/GUI/tela_inicial.py`
+ - **Advanced** -> **Windows specific options** -> **--version-file**: `1.Programa Desktop/GUI/file_version.txt` (Arquivo com os dados de versão)
  - **Advanced** -> **Windows specific options** -> **--uac-admin**: `Enable` (Incializar como administrador)
- - **Settings** -> **Output Directory**: `Modulo/GUI/output`
+ - **Settings** -> **Output Directory**: `1.Programa Desktop/GUI/output/`
 
 **Para criar uma versão portable, com apenas o EXE, em **Onefile** selecione `One File`.**
 
-O `Modulo/GUI/file_version.txt` é gerado pelo `Modulo/GUI/version.yml` utilizando a biblioteca [pyinstaller-versionfile](https://pypi.org/project/pyinstaller-versionfile/). Ele tem a função de informar alguns dados como versão do arquivo, empresa, descrição, etc.
+O `1.Programa Desktop/GUI/file_version.txt` é gerado pelo `1.Programa Desktop/GUI/version.yml` utilizando a biblioteca [pyinstaller-versionfile](https://pypi.org/project/pyinstaller-versionfile/). Ele tem a função de informar alguns dados como versão do arquivo, empresa, descrição, etc.
 
 ### Instalador
 Com o EXE criado, basta gerar o instalador através do programa **Inno Setup** seguindo este passo a passo:
 
 1. Certifique-se de ter o Inno Setup instalado em seu sistema.
-2. Abra o arquivo Modulo/INSTALL/InnoSetup_instalador.iss no Inno Setup.
+2. Abra o arquivo 1.Programa Desktop/INSTALL/InnoSetup_instalador.iss no Inno Setup.
 3. Verifique se as pastas incluídas no instalador estão configuradas corretamente no seção [Files].
 4. Após verificar tudo, clique em "Run" ou pressione F9.
 5. Aguarde até que a compilação seja concluída.
 7. Após a compilação, o instalador será iniciado automaticamente; feche-o.
-8. Localize o novo arquivo do instalador. O diretório padrão é: Modulo\INSTALL\InnoSetup.
-9. Copie o novo arquivo do instalador para a pasta INTRANET:\sistemas\paginas\programas\aferidorDesktop\download.
+8. Localize o novo arquivo do instalador. O diretório padrão é: 1.Programa Desktop\INSTALL\InnoSetup.
+9. Copie o novo arquivo do instalador para a pasta `2.Site/aferidorDesktop/download/`.
 10. Agora, o novo instalador estará disponível para download no site do Aferidor Desktop.
+
+> Obs. O arquivo EXE utilizado para criar o instalador está em `1.Programa Desktop/GUI/output/exePath(UTILIZADO)/aferidorDesktop/`
 
 ### Atualizações no código
 
