@@ -43,7 +43,7 @@ Nosso objetivo foi tornar o processo o mais simples e fluido possível, adotando
 
 Através dessa sequência simples e direta, desde o acesso à página principal até o envio dos dados ao departamento responsável, é garantido um procedimento fluído e acessível a todos os usuários, não apenas simplificando a aferição, mas também assegurando a precisão e confiabilidade dos resultados obtidos.
 
-# Detalhando o programa
+# Página Principal
 
 Ainda neste contexto de simplificação e facilitação do uso foi projeto a página principal do site. O principal foco foi garantir uma experiência agradável, sendo simples e direta, fornecendo indicações claras ao usuário sobre o que precisa ser feito. 
 
