@@ -2,7 +2,7 @@
 #### Nesta seção, você encontrará a documentação completa do nosso sistema, projetada para simplificar a compreensão de seu funcionamento e facilitar futuras manutenções.
 ### Sumário
 
-1. [**Introdução**](https://github.com/adryancf/aferidorDesktop/wiki/Introdu%C3%A7%C3%A3o)
+1. [**Visão Geral**](https://github.com/adryancf/aferidorDesktop/wiki/Introdu%C3%A7%C3%A3o)
  
    Breve visão geral do sistema, seu propósito e importância.
 
