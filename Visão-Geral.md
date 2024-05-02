@@ -75,6 +75,15 @@ Os dados coletados são exibidos instantaneamente na página, oferecendo aos usu
 
 ![image](https://github.com/adryancf/aferidorDesktop/assets/70554459/73f04d4c-71f9-484b-a892-050dcd5bc540)
 
+### Arquivos de Log (`Documents\AferidorDesktop\`)
+
+Em conjunto, o programa armazena automaticamente um resumo completo da última aferição realizada na pasta AferidorDesktop dentro da pasta de Documentos do seu computador. Esse resumo abrange todos os dados enviados para o departamento, facilitando futuras consultas.
+
+![image](https://github.com/adryancf/aferidorDesktop/assets/70554459/7b3d300a-edfc-43e6-919b-f392479c2324)
+
+
+Além disso, em caso de qualquer erro durante o processo, um arquivo de log é gerado e salvo junto ao resumo, detalhando o tipo de erro ocorrido para referência e correção.
+
 ## Formulário de envio completo
 
 Permite o envio de dados coletados junto com informações relevantes sobre o colaborador associado a máquina.
