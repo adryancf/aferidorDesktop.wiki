@@ -2,7 +2,7 @@ Para otimizar a experiência dos usuários com nosso sistema, desenvolvemos dois
 
 Portanto, qualquer dúvida sobre o processo de aferição ou sobre as funcionalidades disponíveis pode ser esclarecida consultando esses arquivos.
 
-Eles estão em [`MANUAIS E FLUXOGRAMAS/DOCUMENTAÇÃO/`](https://github.com/adryancf/aferidorDesktop/tree/main/MANUAIAS%20E%20FLUXOGRAMAS/DOCUMENTA%C3%87%C3%83O) mas podem ser acessados diretamente pelos links abaixo.
+Eles estão em [`MANUAIS E FLUXOGRAMAS/MANUAIS/`](https://github.com/adryancf/aferidorDesktop/tree/main/3.Manuais%20e%20Fluxogramas/MANUAIS) mas podem ser acessados diretamente pelos links abaixo.
 
 * [MANUAL DE USO - HOME.docx](https://github.com/adryancf/aferidorDesktop/blob/main/3.Manuais%20e%20Fluxogramas/MANUAIS/MANUAL%20DE%20USO%20-%20HOME.docx) 
 
