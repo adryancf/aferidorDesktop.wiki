@@ -4,7 +4,7 @@ Portanto, qualquer dúvida sobre o processo de aferição ou sobre as funcionali
 
 Eles estão em [`MANUAIS E FLUXOGRAMAS/DOCUMENTAÇÃO/`](https://github.com/adryancf/aferidorDesktop/tree/main/MANUAIAS%20E%20FLUXOGRAMAS/DOCUMENTA%C3%87%C3%83O) mas podem ser acessados diretamente pelos links abaixo.
 
-* [MANUAL DE USO - PAGINA PRINCIPAL.docx](https://github.com/adryancf/aferidorDesktop/blob/main/MANUAIAS%20E%20FLUXOGRAMAS/DOCUMENTA%C3%87%C3%83O/MANUAL%20DE%20USO%20-%20PAGINA%20PRINCIPAL%20-%20C%C3%B3pia.docx) 
+* [MANUAL DE USO - PAGINA PRINCIPAL.docx](3.Manuais%20e%20Fluxogramas/DOCUMENTAÇÃO/MANUAL%20DE%20USO%20-%20ADMINISTRADOR.docx) 
 
-* [MANUAL DE USO - ADMINISTRADOR.docx](https://github.com/adryancf/aferidorDesktop/blob/main/MANUAIAS%20E%20FLUXOGRAMAS/DOCUMENTA%C3%87%C3%83O/MANUAL%20DE%20USO%20-%20ADMINISTRADOR.docx)
+* [MANUAL DE USO - ADMINISTRADOR.docx](3.Manuais%20e%20Fluxogramas/DOCUMENTAÇÃO/MANUAL%20DE%20USO%20-%20ADMINISTRADOR.docx)
 
