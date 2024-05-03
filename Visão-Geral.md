@@ -125,7 +125,7 @@ Nessa tela, o sistema compara todos os softwares instalados na máquina verifica
 
 O administrador, ao identificar algum software que julgue necessário associar à máquina, pode fazê-lo através do botão de adição (+). Após enviar essa ação, o programa será vinculado à máquina selecionada.
 
-![image](https://github.com/adryancf/aferidorDesktop/assets/70554459/27825e29-f13d-4853-a760-082e7b70d1ce)
+https://github.com/adryancf/aferidorDesktop/assets/70554459/c0d5c0d0-dc85-495a-ba1e-e18361b11002
 
 # Envio dos dados
 
